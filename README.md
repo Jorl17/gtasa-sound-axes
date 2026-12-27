@@ -1,6 +1,6 @@
 # Sound Axes
 
-Fixes mods whose sounds come from the wrong direction or distance when several of them are installed, such as CLEO scripts with music and [Live Traffic Radio](https://www.patreon.com/cw/peter_99). It also makes these radios and songs silent during cutscenes.
+Fixes mods whose sounds come from the wrong direction or distance when several of them are installed, such as [CLEO](https://github.com/cleolibrary/CLEO4) scripts with music and [Live Traffic Radio](https://www.patreon.com/cw/peter_99). It also makes these radios and songs silent during cutscenes.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -25,13 +25,13 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The problem.** CLEO, MoonLoader and Live Traffic Radio play their 3D sounds with the same library, `bass.dll`. This library has only one listener for all of them. Each of the three mods sets it in every frame, but each one writes the x, y and z axes of the game in a different order. So a sound of one mod is heard from the listener of another, at a wrong place.
+**The problem.** [CLEO](https://github.com/cleolibrary/CLEO4), [MoonLoader](https://www.blast.hk/moonloader/) and [Live Traffic Radio](https://www.patreon.com/cw/peter_99) play their 3D sounds with the same library, `bass.dll`. This library has only one listener for all of them. Each of the three mods sets it in every frame, but each one writes the x, y and z axes of the game in a different order. So a sound of one mod is heard from the listener of another, at a wrong place.
 
 **The fix.** In each module that uses them, we replace the functions `BASS_Set3DPosition` and `BASS_ChannelSet3DPosition`. When a module sets the listener, we compare the position with the camera of the game to find the order that this module uses. We then pass on every position in one order: x, z, y.
 
-**Gang cars.** The script GangsWithMusic of Busy Pedestrians plays the songs of a gang in one car at a time. We remove the radio of Live Traffic Radio from that car while the script uses it, so only one song plays there.
+**Gang cars.** The script GangsWithMusic of [Busy Pedestrians](https://libertycity.net/files/gta-san-andreas/199982-busy-pedestrians-peds-events-project.html) plays the songs of a gang in one car at a time. We remove the radio of [Live Traffic Radio](https://www.patreon.com/cw/peter_99) from that car while the script uses it, so only one song plays there.
 
-**Cutscenes.** These mods do not notice a cutscene. We make Live Traffic Radio pause as it does in the menu, and move the 3D sounds of scripts so far away that you cannot hear them. For Live Traffic Radio this works only in version 2.0.
+**Cutscenes.** These mods do not notice a cutscene. We make [Live Traffic Radio](https://www.patreon.com/cw/peter_99) pause as it does in the menu, and move the 3D sounds of scripts so far away that you cannot hear them. For [Live Traffic Radio](https://www.patreon.com/cw/peter_99) this works only in version 2.0.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -57,7 +57,7 @@ The offsets count from the start of the loaded file:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
@@ -65,7 +65,7 @@ The test uses a stand-in for the camera and three callers with the axis orders o
 
     test_sound_axes.exe
 
-With the path of one of these mods, it also loads that plugin and checks our change in it. For this, `bass.dll` must be in the same folder, except with Live Traffic Radio:
+With the path of one of these mods, it also loads that plugin and checks our change in it. For this, `bass.dll` must be in the same folder, except with [Live Traffic Radio](https://www.patreon.com/cw/peter_99):
 
     test_sound_axes.exe <plugin>
 
