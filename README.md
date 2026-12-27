@@ -7,9 +7,9 @@ An add-on for GTA San Andreas. It is part of [my custom GTA San Andreas mod set]
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
-- Any two of CLEO 4.4.4, MoonLoader 026 and Live Traffic Radio 2.0.
-- Optional: Busy Pedestrians of 26 September 2026.
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+- Any two of [CLEO](https://github.com/cleolibrary/CLEO4) 4.4.4, [MoonLoader](https://www.blast.hk/moonloader/) 026 and [Live Traffic Radio](https://www.patreon.com/cw/peter_99) 2.0.
+- Optional: [Busy Pedestrians](https://libertycity.net/files/gta-san-andreas/199982-busy-pedestrians-peds-events-project.html) of 26 September 2026.
 
 ## Install
 
