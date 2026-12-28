@@ -1,6 +1,6 @@
 # Sound Axes
 
-Fixes mods whose sounds come from the wrong direction or distance when several of them are installed, such as [CLEO](https://github.com/cleolibrary/CLEO4) scripts with music and [Live Traffic Radio](https://www.patreon.com/cw/peter_99). It also makes these radios and songs silent during cutscenes.
+Fixes mods whose sounds come from the wrong direction or distance when several of them are installed, such as [CLEO](https://github.com/cleolibrary/CLEO4) scripts with music and [Live Traffic Radio](https://www.patreon.com/cw/peter_99). These radios and songs are also silent during cutscenes.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -61,7 +61,7 @@ Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in 
 
     sh build.sh
 
-The test uses a stand-in for the camera and three callers with the axis orders of the three mods. It needs no other files:
+The test uses a stand-in for the camera and three callers with the axis orders of the three mods. No other files are necessary:
 
     test_sound_axes.exe
 
